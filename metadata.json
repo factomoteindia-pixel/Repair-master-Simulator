@@ -1,0 +1,6 @@
+{
+  "name": "Repair Master Simulator",
+  "description": "A cozy, tactile vintage repair workbench game. Disassemble, clean, swap parts, solder, reassemble, and test 8 charming heirloom items while building your custom display shelf.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
